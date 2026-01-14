@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Stone Paper Scissor</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="game">
+    <h1>Chooose Stone 🪨 or Paper 📄 or Scissor ✂️</h1>
+
+    <form method="POST" action="/">
+        <button type="submit" name="choice" value="s">Stone</button>
+        <button type="submit" name="choice" value="p">Paper</button>
+        <button type="submit" name="choice" value="c">Scissor</button>
+    </form>
+
+
+    {% if result %}
+        <p>You chose: <b>{{ user }}</b></p>
+        <p>Computer chose: <b>{{ computer }}</b></p>
+        <h2>{{ result }}</h2>
+    {% endif %}
+</div>
+
+</body>
+</html>
